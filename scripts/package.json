@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "puppeteer": "^24.37.5",
+    "wait-on": "^9.0.4"
+  }
+}

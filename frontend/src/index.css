@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-hacker-bg text-hacker-text font-mono;
+  }
+}
+
+/* Custom Scrollbar for Terminal feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-hacker-bg;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-hacker-border rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-hacker-muted;
+}
+
+/* Terminal Cursor Blink */
+.animate-blink {
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
